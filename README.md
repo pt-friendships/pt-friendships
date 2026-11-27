@@ -1,5 +1,7 @@
 <img src="https://files.catbox.moe/s1ueuh.png">
 
+# on a slight break right now! This break may take a few weeks since winter break is soon.
+
 All finished! you may nominate more because it seems Ill be able to continue this account!
 
 if i havent added your request, it might be possible that it did not send to me... you can always try sending it again!
@@ -8,7 +10,7 @@ Hello! welcome to this page. This is where you write one of the friendships (by 
 
 # <a href="https://friendingeveryonehi.straw.page/"></i>strawpage to request!</i>
 
-<a href="https://github.com/yuriclown"></i>yuriclown</i></a> <a href="https://github.com/N1TEB0I"></i>n1teb0i</i></a> <a href="https://github.com/gambitsgrave"></i>gambitsgrave</i></a> <a href="https://github.com/jia-baoyu"></i>jia-baoyu</i></a> < the bestest friends of fat gc!
+<a href="https://github.com/yuriclown"></i>yuriclown</i></a> <a href="https://github.com/N1TEB0I"></i>n1teb0i</i></a> <a href="https://github.com/gambitsgrave"></i>gambitsgrave</i></a> < the bestest friends of fat gc!
 
 <a href="https://github.com/clownfoe"></i>clownfoe</i></a> <a href="https://github.com/realdustsans"></i>realdustfans</i></a> < amazing duo that loves spending time together!
 
@@ -320,7 +322,7 @@ yall are so cool, probably one of my best online frends ever! - <a href="https:/
 
 <a href="https://github.com/CrimsonRainWitch"></i>crimsonrainwitch</i></a> < youre the best wife and soulmate i could ever ask for! - <a href="https://github.com/flaskofvodka"></i>flaskofvodka</i></a> 
 
-<a href="https://github.com/Planetlords"></i>planetlords</i></a> < youre one of the best people ive ever met, youve been with me since 2024 and we never stopped talking. I appreciate you so much! - <a href="https://github.com/ch3shyre"></i>ch3shyre</i></a>
+<a href="https://github.com/PIanetlords"></i>pianetlords</i></a> < youre one of the best people ive ever met, youve been with me since 2024 and we never stopped talking. I appreciate you so much! - <a href="https://github.com/ch3shyre"></i>ch3shyre</i></a>
 
 <a href="https://github.com/spam-tune"></i>spam-tune</i></a> < i love you and youre goated as hell! - anon
 
@@ -346,7 +348,7 @@ yall are so cool, probably one of my best online frends ever! - <a href="https:/
 
 <a href="https://github.com/mutiIator"></i>mutiIator</i></a> <a href="https://github.com/travissamuelrapid"></i>travisrapidd</i></a> < closest bestest friends duo!
 
-<a href="https://github.com/THEBLACKROOK"></i>theblackrook</i></a> <a href="https://github.com/RUST-010"></i>rust-010</i></a> <a href="https://github.com/VlSCARTE"></i>vlscarte</i></a> < i love you guys so much, we are the EverymanHybrid crew amongst many other quartets! - <a href="https://github.com/j777ckpot"></i>j777ckpot</i></a> 
+<a href="https://github.com/THEBLACKROOK"></i>theblackrook</i></a> <a href="https://github.com/elliotbuilder"></i>elliotbuilder</i></a> <a href="https://github.com/VlSCARTE"></i>vlscarte</i></a> < i love you guys so much, we are the EverymanHybrid crew amongst many other quartets! - <a href="https://github.com/j777ckpot"></i>j777ckpot</i></a> 
 
 <a href="https://github.com/malepregnancy"></i>malepregnancy</i></a> <a href="https://github.com/dearcheshire"></i>dearcheshire</i></a> <a href="https://github.com/stitched-scars"></i>stitched-scars</i></a> <a href="https://github.com/silveryuu"></i>silveryuu</i></a> <a href="https://github.com/SFOTHS"></i>sfoths</i></a> <a href="https://github.com/rabbitslop"></i>rabbitslop</i></a> <a href="https://github.com/loafyaoi"></i>loafyaoi</i></a> <a href="https://github.com/metadow"></i>metadow</i></a> < words cannot explain how grateful i am for meeting you guys, i love you all so much! - <a href="https://github.com/asrieluo"></i>asrieluo</i></a> 
 
@@ -398,7 +400,7 @@ yall are so cool, probably one of my best online frends ever! - <a href="https:/
 
 <a href="https://github.com/uv-light"></i>uv-light</i></a> <a href="https://github.com/priijan"></i>priijan</i></a> < amazing duo!
 
-<a href="https://github.com/sorrowfulpredict"></i>sorrowfulpredict</i></a> < i love you, its an honour for me to meet you and be your partner! - <a href="https://github.com/Gatita-here"></i>gatita-here</i></a> 
+<a href="https://github.com/sealsoro"></i>sealsoro</i></a> < i love you, its an honour for me to meet you and be your partner! - <a href="https://github.com/Gatita-here"></i>gatita-here</i></a> 
 
 <a href="https://github.com/Twixxel-Lessgo"></i>twixxel-lessgo</i></a> <a href="https://github.com/Ilove-him"></i>ilove-him</i></a> <a href="https://github.com/Tailingman"></i>tailingman</i></a> <a href="https://github.com/SweetNightmaress"></i>sweetnightmaress</i></a> < you all are very important to me, i have no regrets meeting you guys! - <a href="https://github.com/Gatita-here"></i>gatita-here</i></a>
 
@@ -528,14 +530,36 @@ Dibblydingos GC < i love all of you!
 
 <a href="https://github.com/soukeyeeee"></i>soukeyeeee</i></a> <a href="https://github.com/witchinghourx"></i>witchinghourx</i></a> <a href="https://github.com/Flayedrocker"></i>flayedrocker</i></a> Ethan Evan < you guys have no idea how much i dreamt of people like you entering my life. - <a href="https://github.com/TheLongLongHoliday"></i>thelonglongholiday</i></a>
 
-<a href="https://github.com/Silencewasnothere"></i>silencewasnothere</i></a> <a href="https://github.com/iTrappedFan"></i>itrappedfan</i></a> < the Oddysal duo!
+<a href="https://github.com/S9okeishere"></i>s9okeishere</i></a> <a href="https://github.com/iTrappedFan"></i>itrappedfan</i></a> < the Oddysal duo!
 
-<a href="https://github.com/N0VALIT3"></i>n0valit3</i></a> <a href="https://github.com/hatredcreation"></i>hatredcreation</i></a> <a href="https://github.com/s3edly"></i>s3edly</i></a> <a href="https://github.com/Lu4an44"></i>lu4n44</i></a> <a href="https://github.com/sirencore"></i>sirencore</i></a> <a href="https://github.com/antonelli"></i>antonelli</i></a> < i love all of you guys! - anon
+<a href="https://github.com/N0VALIT3"></i>n0valit3</i></a> <a href="https://github.com/hatredcreation"></i>hatredcreation</i></a> <a href="https://github.com/s3edly"></i>s3edly</i></a> <a href="https://github.com/Lu4an44"></i>lu4n44</i></a> <a href="https://github.com/sirencore"></i>sirencore</i></a> <a href="https://github.com/antoneIIi"></i>antoneIIi</i></a> < i love all of you guys! - anon
 
 <a href="https://github.com/frag1leserendip1ty"></i>frag1leserendip1ty</i></a> <a href="https://github.com/IceyMew"></i>iceymew</i></a> < you guys make me so happy and make me feel better whenever youre around! - <a href="https://github.com/ReplicaOfAffection"></i>replicaofaffection</i></a> 
 
-<a href="https://github.com/GET-H4XX3D"></i>get-h4xx3d</i></a> <a href="https://github.com/RUST-010"></i>rust-010</i></a> <a href="https://github.com/UNLEASH-NOLI"></i>unleash-noli</i></a> < 007n7, Elliot and Noli trio!
+<a href="https://github.com/GET-H4XX3D"></i>get-h4xx3d</i></a> <a href="https://github.com/elliotbuilder"></i>elliotbuilder</i></a> <a href="https://github.com/UNLEASH-NOLI"></i>unleash-noli</i></a> < 007n7, Elliot and Noli trio!
 
 <a href="https://github.com/VArtfultrust"></i>vartfultrust</i></a> <a href="https://github.com/Testing-Ter"></i>testing-ter</i></a> < the evil cousin duo!
+
+<a href="https://github.com/N0VALIT3"></i>n0valit3</i></a> <a href="https://github.com/AdiosT0reador"></i>adiost0reador</i></a> <a href="https://github.com/hatredcreation"></i>hatredcreation</i></a> <a href="https://github.com/L1tCigarett3"></i>l1tcigarett3</i></a> <a href="https://github.com/antoneIIi"></i>antoneIIi</i></a> <a href="https://github.com/voidpup"></i>voidpup</i></a> <a href="https://github.com/coldifiedmc"></i>coldifiedmc</i></a> <a href="https://github.com/abyssegoistT"></i>abyssegoistt</i></a> <a href="https://github.com/null-leader"></i>null-leader</i></a> <a href="https://github.com/skephaloyaoi"></i>skephaloyaoi</i></a> <a href="https://github.com/SweetSlingshot"></i>sweetslingshot</i></a> < i am grateful with you guys with pretty conversations, you've changed my life! - <a href="https://github.com/sweetdovey"></i>sweetdovey</i></a> 
+
+<a href="https://github.com/asheistheUGLIEST"></i>asheistheugliest</i></a> <a href="https://github.com/informationbroker"></i>informationbroker</i></a> < amazing duo!
+<a href="https://github.com/T0R4X"></i>t0r4x</i></a> 
+<a href="https://github.com/vodkasour"></i>vodkasour</i></a> <a href="https://github.com/amourresonance"></i>amourresonance</i></a> <a href="https://github.com/divearchive"></i>divearchive</i></a> <a href="https://github.com/incubaby"></i>incubaby</i></a> < i love you all a lot and i appreciate our time together! - <a href="https://github.com/holedwelling"></i>holedwelling</i></a>
+
+<a href="https://github.com/healrr"></i>healrr</i></a> <a href="https://github.com/corruptedscall"></i>corruptedscall</i></a> <a href="https://github.com/TheTrueEyecollective"></i>thetrueeyecollective</i></a> <a href="https://github.com/202xyuri"></i>202xyuri</i></a> <a href="https://github.com/clockworkclover"></i>clockworkclover</i></a> <a href="https://github.com/deviousduoz"></i>deviousduoz</i></a> <a href="https://github.com/casino-flush"></i>casino-flush</i></a> <a href="https://github.com/prize-flush"></i>prize-flush</i></a> <a href="https://github.com/Gr1mzR0se"></i>gr1mzr0se</i></a> <a href="https://github.com/pwppy"></i>pwppy</i></a> Scar Scythe < the R0B10XIANS!
+
+<a href="https://github.com/1SPOKEISHERE"></i>1spokeishere</i></a> < you are the best little brother to me, i love spending time talking and listening to you! - <a href="https://github.com/S9okeishere"></i>s9okeishere</i></a> 
+
+<a href="https://github.com/Gatita-here"></i>gatita-here</i></a> <a href="https://github.com/itrappedfan"></i>itrappedfan</i></a> < I lve you both, i hope you guys are doing well and fine! - <a href="https://github.com/S9okeishere"></i>s9okeishere</i></a>  
+
+<a href="https://github.com/Pale-garden"></i>pale-garden</i></a> <a href="https://github.com/dvelowgraves"></i>dvelowgraves</i></a> < the Strongest duo!
+
+<a href="https://github.com/kursein"></i>kursein</i></a> <a href="https://github.com/cvspivn"></i>cvspivn</i></a> < the best dragon and bunny sibling duo!
+
+<a href="https://github.com/AshtonHatesPowerChords"></i>ashtonhatespowerchords</i></a> <a href="https://github.com/BackupBeatle"></i>backupbeatle</i></a> < you both are very nice to be around with! - anon
+
+<a href="https://github.com/rosesnchampagne"></i>rosesnchampagne</i></a> <a href="https://github.com/silencedlove"></i>silencedlove</i></a> <a href="https://github.com/queenadrenna"></i>queenadrenna</i></a> <a href="https://github.com/hall0lie"></i>hall0lie</i></a> <a href="https://github.com/PiercingVengeance"></i>piercingvengeance</i></a> <a href="https://github.com/nortithacanon"></i>nortithacanon</i></a> <a href="https://github.com/rensh1"></i>rensh1</i></a> <a href="https://github.com/kawaiipuppymalcolm"></i>kawaiipuppymalcolm</i></a> <a href="https://github.com/canis-canen-edit"></i>canis-canen-edit</i></a> 
+
+<a href="https://github.com/Mavakorolev"></i>mavakorolev</i></a> <a href="https://github.com/adstremus"></i>adstremus</i></a> < i think they look so cool together! - anon
 
 requests might be added a little more slower :( exams and school is really stressing me! I still plan on continuing this, because i love spreading the joy of others.
