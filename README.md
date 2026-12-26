@@ -28,7 +28,7 @@ Hello! welcome to this page. This is where you write one of the friendships (by 
 
 <a href="https://github.com/gamblersi"></i>gamblersi</i></a> <a href="https://github.com/DEBTHVERIFIED"></i>debthverified</i></a> < the doublefedora duo!
 
-<a href="https://github.com/Acid-batz"></i>Acid-batz</i></a> <a href="https://github.com/eggypancake1"></i>eggypancake1</i></a> <a href="https://github.com/misfortunes-s"></i>misfortunes-s</i></a> < you guys are very funny, we got very close by a short time and you all are the coolest ever! love you guys platonically - <a href="https://github.com/N1TEB0I"></i>N1TEB0I</i></a>
+<a href="https://github.com/whatsahearrt"></i>whatsahearrt</i></a> <a href="https://github.com/eggypancake1"></i>eggypancake1</i></a> <a href="https://github.com/misfortunes-s"></i>misfortunes-s</i></a> < you guys are very funny, we got very close by a short time and you all are the coolest ever! love you guys platonically - <a href="https://github.com/N1TEB0I"></i>N1TEB0I</i></a>
 
 <a href="https://github.com/sorbetflakes"></i>sorbetflakes</i></a> < your best friend of 6 years thinks youre a wonderful friend, you have good jokes and is a fun person to go adventures with!
 
@@ -170,7 +170,7 @@ Hello! welcome to this page. This is where you write one of the friendships (by 
 
 <a href="https://github.com/devimccallion"></i>devimccallion</i></a> < thank you for alwways being so kind, anytime we hang out you make me so happy! - <a href="https://github.com/funk4punks"></i>funk4punks</i></a> 
 
-<a href="https://github.com/N1TEB0I"></i>n1teb0i</i></a> < ive gotten closer with you, you are so funny and i love spending time with you! - <a href="https://github.com/Acid-batz"></i>acid-batz</i></a> 
+<a href="https://github.com/N1TEB0I"></i>n1teb0i</i></a> < ive gotten closer with you, you are so funny and i love spending time with you! - <a href="https://github.com/whatsahearrt"></i>whatsahearrt</i></a> 
 
 <a href="https://github.com/frikisenpai69"></i>frikisenpai69</i></a> <a href="https://github.com/xeijirou"></i>xeijirou</i></a> < you guys are the few people i felt close with, stay awesome! - anon
 
