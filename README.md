@@ -1,6 +1,6 @@
 <img src="https://files.catbox.moe/s1ueuh.png">
 
-# on a slight break right now! This break may take a few weeks since winter break is soon.
+# bruh i realised that winter break is only 2 weeks of holiday
 
 All finished! you may nominate more because it seems Ill be able to continue this account!
 
@@ -27,8 +27,6 @@ Hello! welcome to this page. This is where you write one of the friendships (by 
 <a href="https://github.com/larrytrainor"></i>larrytrainor</i></a> < i love spending time with him! much love for him - anon
 
 <a href="https://github.com/gamblersi"></i>gamblersi</i></a> <a href="https://github.com/DEBTHVERIFIED"></i>debthverified</i></a> < the doublefedora duo!
-
-<a href="https://github.com/Nadd-nadd"></i>nadd-nadd</i></a> <a href="https://github.com/itrap-2245"></i>itrap-2245</i></a> < the gays duo + frozengambler duo!
 
 <a href="https://github.com/Acid-batz"></i>Acid-batz</i></a> <a href="https://github.com/eggypancake1"></i>eggypancake1</i></a> <a href="https://github.com/misfortunes-s"></i>misfortunes-s</i></a> < you guys are very funny, we got very close by a short time and you all are the coolest ever! love you guys platonically - <a href="https://github.com/N1TEB0I"></i>N1TEB0I</i></a>
 
@@ -176,7 +174,7 @@ Hello! welcome to this page. This is where you write one of the friendships (by 
 
 <a href="https://github.com/frikisenpai69"></i>frikisenpai69</i></a> <a href="https://github.com/xeijirou"></i>xeijirou</i></a> < you guys are the few people i felt close with, stay awesome! - anon
 
-<a href="https://github.com/kunakunah"></i>kunakunah</i></a> <a href="https://github.com/vatrinyasin"></i>vatrinyasin</i></a> <a href="https://github.com/wifiesh"></i>wifiesh</i></a> <a href="https://github.com/ENUMAELlSH"></i>enumaelish</i></a> <a href="https://github.com/ch3shyre"></i>ch3shyre</i></a> <a href="https://github.com/bastetngeb"></i>bastetngeb</i></a> <a href="https://github.com/Acid-batz"></i>acid-batz</i></a> <a href="https://github.com/shxrkyxio"></i>shxrkyxio</i></a> <a href="https://github.com/OLD-D0LL"></i>old-d0ll</i></a> <a href="https://github.com/Lxnkzz"></i>lxnkzz</i></a> <a href="https://github.com/ESSH-DiamonGold"></i>essh-diamongold</i></a> <a href="https://github.com/weltita"></i>weltita</i></a> <a href="https://github.com/sorbetflakes"></i>sorbetflakes</i></a> <a href="https://github.com/LAVIEDOTOK"></i>laviedotok</i></a> <a href="https://github.com/newestalbum"></i>newestalbum</i></a> <a href="https://github.com/Hound-of-Ulster"></i>hound-of-ulster</i></a> <a href="https://github.com/fouIIegacy"></i>foullegacy</i></a> <a href="https://github.com/cherryflavoredfoam"></i>cherryflavoredfoam</i></a> <a href="https://github.com/deerbier"></i>deerbier</i></a> < the kunalings!
+<a href="https://github.com/vatrinyasin"></i>vatrinyasin</i></a> <a href="https://github.com/wifiesh"></i>wifiesh</i></a> <a href="https://github.com/ENUMAELlSH"></i>enumaelish</i></a> <a href="https://github.com/ch3shyre"></i>ch3shyre</i></a> <a href="https://github.com/whatsahearrt"></i>whatsahearrt</i></a> <a href="https://github.com/maapicc"></i>maapicc</i></a> <a href="https://github.com/ashulynnx"></i>ashulynnx</i></a> <a href="https://github.com/kadita-san"></i>kadita-san</i></a> <a href="https://github.com/Itsmeandrel"></i>itsmeandrel</i></a> < the cheeseburgs!
 
 <a href="https://github.com/dragonplays-forsaken"></i>dragonplays-forsaken</i></a> <a href="https://github.com/ravensev"></i>ravensev</i></a> < awesome duo!
 
@@ -286,7 +284,7 @@ Hello! welcome to this page. This is where you write one of the friendships (by 
 
 <a href="https://github.com/aesvic"></i>aesvic</i></a> <a href="https://github.com/gumbawll"></i>gumbawll</i></a> <a href="https://github.com/starfollower"></i>starfollower</i></a> <a href="https://github.com/lovemaz"></i>lovemaz</i></a> <a href="https://github.com/montlie"></i>montlie</i></a> <a href="https://github.com/sirinoel"></i>sirinoel</i></a> < amazing friend group!
 
-<a href="https://github.com/flairforthedramatic"></i>flairforthedramatic</i></a> <a href="https://github.com/Ironmary"></i>lronmary</i></a> <a href="https://github.com/bunchoffriends"></i>bunchoffriends</i></a> <a href="https://github.com/toxicgemstone"></i>toxicgemstone</i></a> < the bunch of friends of ponytown!
+<a href="https://github.com/flairforthedramatic"></i>flairforthedramatic</i></a> <a href="https://github.com/Ironmary"></i>lronmary</i></a> <a href="https://github.com/bunchoffriends"></i>bunchoffriends</i></a> <a href="https://github.com/Flayedrocker"></i>Flayedrocker</i></a> < the bunch of friends of ponytown!
 
 <a href="https://github.com/THEFA1THFUL"></i>thefa1thful</i></a> < best father figure!
 
@@ -561,5 +559,23 @@ Dibblydingos GC < i love all of you!
 <a href="https://github.com/rosesnchampagne"></i>rosesnchampagne</i></a> <a href="https://github.com/silencedlove"></i>silencedlove</i></a> <a href="https://github.com/queenadrenna"></i>queenadrenna</i></a> <a href="https://github.com/hall0lie"></i>hall0lie</i></a> <a href="https://github.com/PiercingVengeance"></i>piercingvengeance</i></a> <a href="https://github.com/nortithacanon"></i>nortithacanon</i></a> <a href="https://github.com/rensh1"></i>rensh1</i></a> <a href="https://github.com/kawaiipuppymalcolm"></i>kawaiipuppymalcolm</i></a> <a href="https://github.com/canis-canen-edit"></i>canis-canen-edit</i></a> 
 
 <a href="https://github.com/Mavakorolev"></i>mavakorolev</i></a> <a href="https://github.com/adstremus"></i>adstremus</i></a> < i think they look so cool together! - anon
+
+<a href="https://github.com/soapgaz"></i>soapgaz</i></a> < I love sitting with you everyday, you make my day so much better! - maka
+
+<a href="https://github.com/zBankaSoli"></i>zBankaSoli</i></a> < you are the most loved by your best friend, i always knew that id find someone like you who is amazing!
+
+<a href="https://github.com/voidpup"></i>voidpup</i></a> <a href="https://github.com/0SEVN7"></i>0sevn7</i></a> <a href="https://github.com/sa9arata"></i>sa9arata</i></a> <a href="https://github.com/coldifiedmc"></i>coldifiedmc</i></a> <a href="https://github.com/Enchantyy"></i>enchantyy</i></a> <a href="https://github.com/TastyReality"></i>tastyreality</i></a> <a href="https://github.com/rolzach"></i>rolzach</i></a> <a href="https://github.com/LCB67"></i>lcb67</i></a> < friends that are close like family!
+
+<a href="https://github.com/chocopawzs"></i>chocopawzs</i></a> <a href="https://github.com/popfetti"></i>popfetti</i></a> < inseparable duo since kids!
+
+<a href="https://github.com/PPolarity"></i>ppolarity</i></a> < you are the best, i love you so much! - <a href="https://github.com/jaidensr"></i>jaidensr</i></a>
+
+<a href="https://github.com/protectioncharm"></i>protectioncharm</i></a> < youre the best thing that happened to me so thank you for being with me! - <a href="https://github.com/AbsoluteFloweraholic"></i>absolutefloweraholic</i></a>
+
+<a href="https://github.com/A-ReGect"></i>a-regect</i></a> <a href="https://github.com/rustyslove"></i>rustyslove</i></a> < you guys are so fun to be with, i hope that our trio lasts forever! - <a href="https://github.com/rogenny"></i>rogenny</i></a> 
+
+<a href="https://github.com/B1TTER-PUPP3T"></i>2quet</i></a> < I think that youre the coolest and chillest person ever, you remind me of other cooler people and I am excited to be your friend. - anon
+
+<a href="https://github.com/Kan-Purple"></i>kan-purple</i></a> < thank you for 2 years of being my best friend and closest friend, i hope we stay friends longer! - <a href="https://github.com/pupphen"></i>pupphen</i></a> 
 
 requests might be added a little more slower :( exams and school is really stressing me! I still plan on continuing this, because i love spreading the joy of others.
